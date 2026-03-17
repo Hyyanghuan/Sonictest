@@ -1,0 +1,8 @@
+pytest>=7.0
+pytest-asyncio>=0.23
+requests>=2.31
+websockets>=11.0
+jsonschema>=4.19
+pytest-xdist>=3.3
+tenacity>=8.2
+html-testRunner>=1.2.1
